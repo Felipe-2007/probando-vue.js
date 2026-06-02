@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bombillo detallado en código</title>
+
+
+  <link rel="stylesheet" href="css.css">
+
+
+
+</head>
+
+
+<body :class="{ dark: lightOn }">
+
+
+  <h1>Bombillo detallado en código</h1>
+  <p>Al encender el bombillo, el tema pasa a oscuro; al apagarlo, vuelve a claro.</p>
+
+
+  <div id="app">
+    <div id="lamp">
+      <div id="bulb" :style="{ background: lightOn ? 'radial-gradient(circle at 50% 30%, purple 40%, orange 100%)' : 'radial-gradient(circle at 50% 30%, #ddd 40%, #aaa 100%)', boxShadow: lightOn ? '0 0 50px purple' : 'none' }"></div>
+      <div id="neck"></div>
+      <div id="base"></div>
+    </div>
+
+
+    <button v-on:click="lightOn = !lightOn">
+      {{ lightOn ? 'Apagar bombillo' : 'Encender bombillo' }}
+    </button>
+  </div>
+
+  
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="lampara.js"></script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
